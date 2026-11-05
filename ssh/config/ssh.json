@@ -1,0 +1,207 @@
+{
+  "categories": [
+    "默认",
+    "m9",
+    "p7"
+  ],
+  "connections": [
+    {
+      "name": "rpdzkj",
+      "host": "192.168.73.200",
+      "script": "rpdzkj.sh",
+      "category": "默认"
+    },
+    {
+      "name": "sdznkj",
+      "host": "192.168.73.150",
+      "script": "sdznkj.sh",
+      "category": "默认"
+    },
+    {
+      "name": "vpn_m9_01",
+      "host": "10.0.12.2",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_02",
+      "host": "10.0.12.3",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_03",
+      "host": "10.0.12.4",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_04",
+      "host": "10.0.12.5",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "花都广场5号机",
+      "host": "10.0.12.6",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "花都广场6号机",
+      "host": "10.0.12.7",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_07",
+      "host": "10.0.12.8",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_08",
+      "host": "10.0.12.9",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_09",
+      "host": "10.0.12.10",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_10",
+      "host": "10.0.12.11",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "vpn_m9_11",
+      "host": "10.0.12.12",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "10.0.10.2 V2",
+      "host": "10.0.10.2",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "深圳V1",
+      "host": "10.0.10.3",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "济南V2",
+      "host": "10.0.10.4",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_m9_12",
+      "host": "10.0.12.13",
+      "script": "vpn_sdznkj.exp",
+      "category": "m9"
+    },
+    {
+      "name": "南网番禺基地V2",
+      "host": "10.0.10.5",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_06",
+      "host": "10.0.10.6",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "南网琶洲(zi-tu-pznw-1)V2",
+      "host": "10.0.10.7",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_08",
+      "host": "10.0.10.8",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_09",
+      "host": "10.0.10.9",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_10",
+      "host": "10.0.10.10",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_11",
+      "host": "10.0.10.11",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_12",
+      "host": "10.0.10.12",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "广州联通创新基地V1",
+      "host": "10.0.10.13",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_14",
+      "host": "10.0.10.14",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_15",
+      "host": "10.0.10.15",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_16",
+      "host": "10.0.10.16",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_17",
+      "host": "10.0.10.17",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "vpn_p7_18",
+      "host": "10.0.10.18",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    },
+    {
+      "name": "sendi",
+      "host": "192.168.73.111",
+      "script": "sendi.sh",
+      "category": "默认"
+    },
+    {
+      "name": "vpn_p7_19",
+      "host": "10.0.10.19",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
+    }
+  ]
+}

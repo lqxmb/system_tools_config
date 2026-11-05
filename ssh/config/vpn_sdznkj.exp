@@ -1,0 +1,45 @@
+#!/usr/bin/expect -f
+
+# 连接阶段最多等待 15 秒，避免网络不可达时无限卡住。
+set timeout 15
+
+# 使用参数作为host
+if {[llength $argv] != 1} {
+    puts stderr "用法: vpn_....exp <host>"
+    exit 2
+}
+set host [lindex $argv 0]
+
+set user "sdznkj"
+set password "sendi4008303030"
+set port "10022"
+
+# 启动SSH会话。accept-new 会自动接受新主机，但仍拒绝已变化的主机密钥。
+spawn ssh \
+    -o ConnectTimeout=10 \
+    -o ServerAliveInterval=30 \
+    -o ServerAliveCountMax=3 \
+    -o StrictHostKeyChecking=accept-new \
+    -p $port $user@$host
+
+# 等待密码提示或连接失败。
+expect {
+    -re "(?i)password:" {
+        send -- "$password\r"
+    }
+    timeout {
+        puts stderr "连接 $host:$port 超时，请检查 VPN、路由和目标设备。"
+        catch {close}
+        catch {wait}
+        exit 124
+    }
+    eof {
+        catch {wait} result
+        exit [lindex $result 3]
+    }
+}
+
+# 交互模式
+interact
+catch {wait} result
+exit [lindex $result 3]

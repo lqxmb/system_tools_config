@@ -1,0 +1,23 @@
+tool_t5,t5工具,~/tool_t5_ws/devel/setup.bash
+tool_m9,m9工具,~/tool_m9_ws/devel/setup.bash
+tool2_m9,m9工具2,~/tool2_m9_ws/devel/setup.bash
+tool_p7,p7工具,~/tool_p7_ws/devel/setup.bash
+tool2_p7,p7工具2,~/tool2_p7_ws/devel/setup.bash
+rover_ws,rover空间,~/rover_ws/devel/setup.bash
+cartographer_ws,cartographer激光定位,~/cartographer_ws/install_isolated/setup.bash
+catkin_ws,我的工作空间,~/catkin_ws/devel/setup.bash
+rm_ws,rm工作空间,~/rm_ws/devel_catkin/setup.bash
+t5_ws,室内巡检机器人,~/t5_ws/devel/setup.bash
+m9_ws,室外清洁机器人,~/m9_ws/devel/setup.bash
+m9_ws_1.1.4.1,当前室外清洁机器人,~/m9_ws_1.1.4.1/devel/setup.bash
+p7_ws,室外巡逻机器人,~/p7_ws/devel/setup.bash
+p7_ws_1.7.8.4,旧版室外巡逻机器人,~/p7_ws_1.7.8.4/devel/setup.bash
+slam_bag_ws,slam_bag_ws,~/slam_bag_ws/devel/setup.bash
+planning_ws,lattice planner 规划决策,~/planning_ws/devel/setup.bash
+m6_ws,室内清洁机器人,~/m6_ws/devel/setup.bash
+emplanner_ws,emplanner 规划决策,~/emplanner_ws/devel/setup.bash
+autoware_ws,autoware 自动驾驶仿真,~/autoware_ws/install/setup.bash
+stdr_ws,多机调度仿真,~/stdr_ws/devel/setup.bash
+motionplan_ws,运动控制工作空间,~/motionplan_ws/devel/setup.bash
+slam_ws,slam定位,~/slam_ws/devel_isolated/setup.bash
+xju-robot,xju-robot,~/xju-robot/devel/setup.bash
