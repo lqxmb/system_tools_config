@@ -202,6 +202,12 @@
       "host": "10.0.10.19",
       "script": "vpn_sdznkj.exp",
       "category": "p7"
+    },
+    {
+      "name": "10.0.15.2 V2",
+      "host": "10.0.15.2",
+      "script": "vpn_sdznkj.exp",
+      "category": "p7"
     }
   ]
 }
