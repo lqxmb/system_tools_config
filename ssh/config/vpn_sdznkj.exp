@@ -3,13 +3,14 @@
 # 连接阶段最多等待 15 秒，避免网络不可达时无限卡住。
 set timeout 15
 
-# 使用参数作为host
+# 独立运行时必须传入一个主机地址；GUI 会传入连接 IP。
 if {[llength $argv] != 1} {
     puts stderr "用法: vpn_....exp <host>"
     exit 2
 }
 set host [lindex $argv 0]
 
+# 默认参数；GUI 的非空字段仅在临时副本中覆盖这些变量。
 set user "sdznkj"
 set password "sendi4008303030"
 set port "10022"
@@ -20,7 +21,7 @@ spawn ssh \
     -o ServerAliveInterval=30 \
     -o ServerAliveCountMax=3 \
     -o StrictHostKeyChecking=accept-new \
-    -p $port $user@$host
+    -p "$port" "$user@$host"
 
 # 等待密码提示或连接失败。
 expect {
