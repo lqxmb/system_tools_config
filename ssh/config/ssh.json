@@ -1,33 +1,33 @@
 {
   "categories": [
     "默认",
-    "m9",
+    "m9_v1",
     "p7"
   ],
   "connections": [
     {
-      "name": "rpdzkj",
+      "name": "3399",
       "host": "192.168.73.200",
-      "script": "rpdzkj.sh",
+      "script": "set_time.sh",
       "category": "默认",
       "user": "rpdzkj",
       "password": "sendi4008303030",
       "port": ""
     },
     {
-      "name": "sdznkj",
+      "name": "3588",
       "host": "192.168.73.150",
-      "script": "sdznkj.sh",
+      "script": "",
       "category": "默认",
-      "user": "",
-      "password": "",
+      "user": "sdznkj",
+      "password": "sendi4008303030",
       "port": ""
     },
     {
       "name": "vpn_m9_01",
       "host": "10.0.12.2",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -36,7 +36,7 @@
       "name": "vpn_m9_02",
       "host": "10.0.12.3",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -45,7 +45,7 @@
       "name": "vpn_m9_03",
       "host": "10.0.12.4",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -54,7 +54,7 @@
       "name": "vpn_m9_04",
       "host": "10.0.12.5",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -63,7 +63,7 @@
       "name": "花都广场5号机",
       "host": "10.0.12.6",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -72,7 +72,7 @@
       "name": "花都广场6号机",
       "host": "10.0.12.7",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -81,7 +81,7 @@
       "name": "vpn_m9_07",
       "host": "10.0.12.8",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -90,7 +90,7 @@
       "name": "vpn_m9_08",
       "host": "10.0.12.9",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -99,7 +99,7 @@
       "name": "vpn_m9_09",
       "host": "10.0.12.10",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -108,7 +108,7 @@
       "name": "vpn_m9_10",
       "host": "10.0.12.11",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -117,7 +117,7 @@
       "name": "vpn_m9_11",
       "host": "10.0.12.12",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -150,10 +150,10 @@
       "port": ""
     },
     {
-      "name": "vpn_m9_12",
+      "name": "韶关12号机",
       "host": "10.0.12.13",
       "script": "vpn_sdznkj.exp",
-      "category": "m9",
+      "category": "m9_v1",
       "user": "",
       "password": "",
       "port": ""
@@ -177,8 +177,8 @@
       "port": ""
     },
     {
-      "name": "南网琶洲(zi-tu-pznw-1)V2",
-      "host": "10.0.10.7",
+      "name": "vpn_p7_08",
+      "host": "10.0.10.8",
       "script": "vpn_sdznkj.exp",
       "category": "p7",
       "user": "",
@@ -186,8 +186,8 @@
       "port": ""
     },
     {
-      "name": "vpn_p7_08",
-      "host": "10.0.10.8",
+      "name": "南网琶洲(zi-tu-pznw-1)V2",
+      "host": "10.0.10.7",
       "script": "vpn_sdznkj.exp",
       "category": "p7",
       "user": "",
@@ -204,7 +204,7 @@
       "port": ""
     },
     {
-      "name": "vpn_p7_10",
+      "name": "ros2小尺寸底盘V2",
       "host": "10.0.10.10",
       "script": "vpn_sdznkj.exp",
       "category": "p7",
@@ -285,12 +285,12 @@
       "port": ""
     },
     {
-      "name": "sendi",
+      "name": "机械臂笔记本",
       "host": "192.168.73.111",
-      "script": "sendi.sh",
+      "script": "",
       "category": "默认",
-      "user": "",
-      "password": "",
+      "user": "sendi",
+      "password": "Sendi@123",
       "port": ""
     },
     {
@@ -312,7 +312,7 @@
       "port": ""
     },
     {
-      "name": "qm",
+      "name": "本机",
       "host": "192.168.73.77",
       "script": "",
       "category": "默认",

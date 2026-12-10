@@ -1,9 +1,9 @@
 #!/bin/bash
 
 # 默认参数；GUI 的非空字段仅在临时副本中覆盖这些变量。
-user="rpdzkj"
-password="sendi4008303030"
-ip="192.168.73.200"
+user="user"
+password="123"
+ip="192.168.73.1"
 port=""
 
 # 独立运行时，第一个参数覆盖默认 IP；不传参数则沿用默认值。
